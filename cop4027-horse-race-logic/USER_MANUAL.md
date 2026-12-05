@@ -13,7 +13,7 @@
 
 ## Server Information
 - Host: localhost
-- Port: 5000
+- Port: 5001
 - The server port can be changed through program arguments.
 - The client host and port can be changed using `-Drace.host` and `-Drace.port` in VM arguments.
 
