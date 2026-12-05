@@ -1,0 +1,12 @@
+edu/uwf/cop4027/server/RaceServer.class
+edu/uwf/cop4027/race/RaceEngine$1.class
+edu/uwf/cop4027/client/ClientLauncher.class
+edu/uwf/cop4027/race/HorseState.class
+edu/uwf/cop4027/server/ClientHandler.class
+edu/uwf/cop4027/race/RaceSnapshot.class
+edu/uwf/cop4027/client/RaceClient.class
+edu/uwf/cop4027/race/RaceActionResult.class
+edu/uwf/cop4027/shared/Protocol.class
+edu/uwf/cop4027/race/RacePhase.class
+edu/uwf/cop4027/race/RaceEngine.class
+edu/uwf/cop4027/client/RaceApplication.class
